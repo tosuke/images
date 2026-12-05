@@ -61,6 +61,13 @@ RUN cmake -S . -B build -G Ninja \
       -DCMAKE_EXE_LINKER_FLAGS=-fuse-ld=mold \
       -DCMAKE_SHARED_LINKER_FLAGS=-fuse-ld=mold \
       -DCMAKE_MODULE_LINKER_FLAGS=-fuse-ld=mold \
+      -DGGML_NATIVE=OFF \
+      -DGGML_SSE42=ON \
+      -DGGML_AVX=ON \
+      -DGGML_AVX2=ON \
+      -DGGML_FMA=ON \
+      -DGGML_F16C=ON \
+      -DGGML_BMI2=ON \
       -DGGML_VULKAN=ON \
       -DLLAMA_BUILD_BORINGSSL=ON \
       -DLLAMA_BUILD_SERVER=ON \
