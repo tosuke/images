@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # renovate: datasource=github-releases depName=ggml-org/llama.cpp versioning=semver
-ARG LLAMA_CPP_REF=v1.1.1
+ARG LLAMA_CPP_REF=v1.2.0
 
 ARG SCCACHE_REDIS_ENDPOINT=
 ARG SCCACHE_LOG=info
